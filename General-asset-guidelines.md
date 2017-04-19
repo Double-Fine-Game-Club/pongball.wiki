@@ -28,4 +28,6 @@ And then add your new assets to that folder _with the same names_ as the variant
     * bumper (filename)
         * bumper (mesh name)
 
+In the case with models, we need the mesh to have the same name as well as the model file, since we reference the mesh, not the file, in unity.
+
 **Note**: Any missing assets in the variant folder will not use the default variant as a fallback. (Needs investigation)

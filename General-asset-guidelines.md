@@ -22,7 +22,8 @@ So we'll end up with the following structure
 * **variant-contrib**
 
 And then add your new assets to that folder _with the same names_ as the variants being overridden, i.e.
-* ball (filename)
-    * ball (mesh name)
-* bumper (filename)
-    * bumper (mesh name)
+* variant-contrib
+    * ball (filename)
+        * ball (mesh name)
+    * bumper (filename)
+        * bumper (mesh name)

@@ -19,8 +19,6 @@ Development Notes
 
 Asset Creation Guides
 
-_Until individual guides are done, I recommend downloading the source blend file from the asset repo as a reference point if you want to get started on modelling_
-
 * [General asset creation guidelines](General-asset-guidelines)
 * Todo: [Asset suggestions](asset-suggestion-list)
 * Todo: [Balls](ball-guide)

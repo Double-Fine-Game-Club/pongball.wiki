@@ -27,3 +27,5 @@ And then add your new assets to that folder _with the same names_ as the variant
         * ball (mesh name)
     * bumper (filename)
         * bumper (mesh name)
+
+**Note**: Any missing assets in the variant folder will not use the default variant as a fallback. (Needs investigation)

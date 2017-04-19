@@ -16,4 +16,14 @@ When we create a new table or work on an existing table, when dragging bumpers f
 # Naming conventions
 
 ## Models and materials
-Variant folders should to be named variant-contributor, and the model name needs to match the base variant naming exactly for unity to load the variant files. Uncertain if this applies to materials as well, as long as the base mesh is found by unity.
+For new variants, create a new folder that matches the existing structure, i.e. **variant-contrib**
+So we'll end up with the following structure
+* variant-lightsoda
+* variant-kgunn
+* **variant-contrib**
+
+And then add your new assets to that folder _with the same names_ as the variants being overridden, i.e.
+* ball (filename)
+    * ball (mesh name)
+* bumper (filename)
+    * bumper (mesh name)

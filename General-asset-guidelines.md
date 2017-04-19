@@ -29,6 +29,7 @@ And then add your new assets to that folder _with the same names_ as the variant
         * bumper (mesh name)
 
 To be on the safe side, always have the same name for models, textures, materials and so on, like this:
+
 ![](https://unity3d.com/sites/default/files/matching_variant_structure.png)
 
 **Note**: Any missing assets in the variant folder will not use the default variant as a fallback. (_Needs investigation_)

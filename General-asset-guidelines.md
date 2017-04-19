@@ -13,9 +13,8 @@ If you click on one of the folders you can see what bundle it belongs to and wha
 When we create a new table or work on an existing table, when dragging bumpers from **variant-lightsoda** for instance, those will be the default assets. If we then load **variant-kgunn** at runtime, assets will be loaded from that folder instead, but for this to work, the assets need to have the same name for unity to find them bumper = bumper, ball = ball, and so on.
 
 
-# Naming conventions
+## Variant naming conventions
 
-## Models and materials
 For new variants, create a new folder that matches the existing structure, i.e. **variant-contrib**
 So we'll end up with the following structure
 * variant-lightsoda

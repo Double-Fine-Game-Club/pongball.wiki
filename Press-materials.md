@@ -29,6 +29,8 @@ Concept art
 [![paddle_k2_hit gif 25b4151514ae2ec482962d93ead33046](https://cloud.githubusercontent.com/assets/1570520/25584021/b4f49d60-2ed7-11e7-9b44-1c6540d0631a.gif)](https://cloud.githubusercontent.com/assets/1570520/25584021/b4f49d60-2ed7-11e7-9b44-1c6540d0631a.gif)
 [![paddle_kednar1 gif 3687b0ada544ffeb5ddd968813d8c31b gif 8dc26a503f6223ba5866ade56c4e6204](https://cloud.githubusercontent.com/assets/1570520/25584077/f7b996f0-2ed7-11e7-8f36-a866e53f19c3.gif)](https://cloud.githubusercontent.com/assets/1570520/25584077/f7b996f0-2ed7-11e7-8f36-a866e53f19c3.gif)
 
+Amnesia Fortnight "Team photo"
+[![teamphoto_final](https://cloud.githubusercontent.com/assets/1570520/25585417/bc89f7cc-2edd-11e7-804c-f6b05ee4f3da.png)](https://cloud.githubusercontent.com/assets/1570520/25585417/bc89f7cc-2edd-11e7-804c-f6b05ee4f3da.png)
 
 ### Logo
 Initial placeholder logo

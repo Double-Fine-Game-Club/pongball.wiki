@@ -1,5 +1,5 @@
 # About Pongball
-**Pongball** is a community developed game being developed as a community activity across Double Fine's 2017 Amnesia Fortnight event, blending Pong and pinball gameplay in a frantic, team based multiplayer experience.
+**Pongball** is a community developed game initially developed as a community activity across Double Fine's 2017 Amnesia Fortnight event, blending Pong and pinball gameplay in a frantic, team based multiplayer experience.
 
 [![video_thumbnail](https://cloud.githubusercontent.com/assets/1570520/24941240/46b0a8e4-1f8c-11e7-92a8-5ab32412d7d4.png)](https://www.youtube.com/watch?v=nkp66Ui04zs)
 
@@ -11,6 +11,10 @@
 Development of **Pongball** is coordinated via GitHub issues, the [#community-amnesia-fortnight IRC channel](http://chat.mibbit.com/?channel=%23amnesia-fortnight-community&server=irc.foonetic.net) on irc.foonetic.net, and the [Double Fine forums](https://forums.doublefine.com/forum/71-community-projects-pongball-friends/).
 
 Initial direction for the project has been provided by community members lightsoda, bobsayshilol and Cheeseness. Once a solid, playable prototype has been achieved, the community will branch out to address [longer term ideas](longer-term-ideas).
+
+In addition to being featured in [Double Fine's forums](https://forums.doublefine.com/forum/80-pongball/) and [Amnesia Fortnight streams](https://www.youtube.com/watch?v=_iL__muiBQ0), Pongball received mentorship from Double Fine developers in the form of [daily Q&A streams](https://forums.doublefine.com/topic/17181-mentor-schedule/).
+
+Pongball was also included with the downloadable prototypes made available to Amnesia Fortnight Humble Bundle supporters.
 
 # Logos And Artwork
 ### Concept Art & Development Shots

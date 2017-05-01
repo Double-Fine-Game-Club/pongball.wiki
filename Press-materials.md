@@ -1,5 +1,5 @@
 # About Pongball
-**Pongball** is a community developed game initially developed as a community activity across Double Fine's 2017 Amnesia Fortnight event, blending Pong and pinball gameplay in a frantic, team based multiplayer experience.
+**Pongball** is a community developed game initially developed as a community activity across Double Fine's 2017 Amnesia Fortnight event, blending Pong and pinball gameplay in a frantic multiplayer experience.
 
 [![video_thumbnail](https://cloud.githubusercontent.com/assets/1570520/24941240/46b0a8e4-1f8c-11e7-92a8-5ab32412d7d4.png)](https://www.youtube.com/watch?v=nkp66Ui04zs)
 

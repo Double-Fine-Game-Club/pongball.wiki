@@ -21,6 +21,7 @@ Asset Creation Guides
 
 * [General asset creation guidelines](General-asset-guidelines)
 * Todo: [Asset suggestions](asset-suggestion-list)
+* [Menu logos](logo-guide)
 * Todo: [Balls](ball-guide)
 * Todo: [Paddles](paddle-guide)
 * Todo: [Obstacles](obstacle-guide)

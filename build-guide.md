@@ -28,7 +28,10 @@ Here's an example build name: `pongball_2017-04-12_b01a8c5`
 
 ### Release Builds
 
-We haven't yet decided on a release build naming scheme, but it's likely to look something like: `pongball_1.0_clever-title-here`
+Release builds should be named: `pongball_X.X.X_YYYYYYY`, where X.X.X is the version number according to [semantic versioning](http://semver.org/) based on the changes since the previous release build and YYYYYYY is the Git short revision as described above.
+
+Here's an example release build name: `pongball_0.1.1_b01a8c5`
+
 
 ## Mac and Linux
 
